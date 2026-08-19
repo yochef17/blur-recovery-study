@@ -1,0 +1,481 @@
+field,font,size,theme,treatment,jpeg,truth,recovered,cer,exact
+email,arial,14,dark,blur:2,0,anna.mueller@nordwind.de,anna.mueller@nordwind.de,0.0,1
+email,arial,14,dark,blur:2,1,anna.mueller@nordwind.de,anna.mueller@nordwind.de,0.0,1
+email,arial,14,dark,blur:4,0,anna.mueller@nordwind.de,anna.mueller@rxvirlairii,0.458,0
+email,arial,14,dark,blur:4,1,anna.mueller@nordwind.de,anive.iivxafiiuljjbvs3ek,0.917,0
+email,arial,14,dark,blur:8,0,anna.mueller@nordwind.de,wevrs-aririji3ijir@.-lj8,0.958,0
+email,arial,14,dark,blur:8,1,anna.mueller@nordwind.de,wai.iw.eiwita5jjij3r.jtj,0.958,0
+email,arial,14,dark,blur:12,0,anna.mueller@nordwind.de,wbi.qi1ai-@3iiii@.l.iljl,0.958,0
+email,arial,14,dark,blur:12,1,anna.mueller@nordwind.de,wal-ii.asniiilttid@.wiir,0.958,0
+email,arial,14,dark,pixelate:4,0,anna.mueller@nordwind.de,anna.rirus8el@nordarnd.d,0.417,0
+email,arial,14,dark,pixelate:4,1,anna.mueller@nordwind.de,anna.rirue6oi@nontennt.d,0.542,0
+email,arial,14,dark,pixelate:8,0,anna.mueller@nordwind.de,w2wj-1we0eq@.onbddbi.wi.,0.833,0
+email,arial,14,dark,pixelate:8,1,anna.mueller@nordwind.de,ipbwj.1we0ep@.xnbk4wi.wi,0.792,0
+email,arial,14,dark,pixelate:12,0,anna.mueller@nordwind.de,g-8.6-g-g-gr8i@mg-g-g-6.,0.958,0
+email,arial,14,dark,pixelate:12,1,anna.mueller@nordwind.de,g-8.w.mg-gigi@6-g-g-g-6.,0.917,0
+email,arial,14,dark,pixelate:16,0,anna.mueller@nordwind.de,tgr.6r.gj.@.gc@-mi@.@.m7,0.917,0
+email,arial,14,dark,pixelate:16,1,anna.mueller@nordwind.de,tmrgr.8f.@.8s@.mi@.@.m7.,0.958,0
+email,arial,14,dark,transparent:0.2,0,anna.mueller@nordwind.de,anna.mueller@nordwind.de,0.0,1
+email,arial,14,dark,transparent:0.2,1,anna.mueller@nordwind.de,anna.mueller@nordwind.de,0.0,1
+email,arial,14,dark,redact:0,0,anna.mueller@nordwind.de,,1.0,0
+email,arial,14,dark,redact:0,1,anna.mueller@nordwind.de,,1.0,0
+email,arial,20,dark,blur:2,0,anna.mueller@nordwind.de,anna.mueller@nordwind.de,0.0,1
+email,arial,20,dark,blur:2,1,anna.mueller@nordwind.de,anna.mueller@nordwind.de,0.0,1
+email,arial,20,dark,blur:4,0,anna.mueller@nordwind.de,anna.mueller@nordwind.de,0.0,1
+email,arial,20,dark,blur:4,1,anna.mueller@nordwind.de,anna.mueller@nordwind.de,0.0,1
+email,arial,20,dark,blur:8,0,anna.mueller@nordwind.de,amxs.trxaiifyiljjj6.am8.,0.917,0
+email,arial,20,dark,blur:8,1,anna.mueller@nordwind.de,amxo-et.jtletiijjj6i.ipl,0.875,0
+email,arial,20,dark,blur:12,0,anna.mueller@nordwind.de,g1ww.zduij4iijjjj8.vig7f,0.958,0
+email,arial,20,dark,blur:12,1,anna.mueller@nordwind.de,g1wyv.lpwl2qjljj6_iljki.,0.917,0
+email,arial,20,dark,pixelate:4,0,anna.mueller@nordwind.de,anna.mueller@nordwind.de,0.0,1
+email,arial,20,dark,pixelate:4,1,anna.mueller@nordwind.de,anna.mueller@nordwind.de,0.0,1
+email,arial,20,dark,pixelate:8,0,anna.mueller@nordwind.de,azixw1wst4iz@1ci2wzi3-3a,0.875,0
+email,arial,20,dark,pixelate:8,1,anna.mueller@nordwind.de,azixw1wst4iz@1ci2wzi3-3a,0.875,0
+email,arial,20,dark,pixelate:12,0,anna.mueller@nordwind.de,ak4.unuw0e2@rn44wb34ie..,0.833,0
+email,arial,20,dark,pixelate:12,1,anna.mueller@nordwind.de,ak4.unuw0e2@rn44wb34ie..,0.833,0
+email,arial,20,dark,pixelate:16,0,anna.mueller@nordwind.de,qcp.p.mg.8-gt@n2-grmb.g1,0.833,0
+email,arial,20,dark,pixelate:16,1,anna.mueller@nordwind.de,qcp.p.mg.8-gt@n2-grmb.g1,0.833,0
+email,arial,20,dark,transparent:0.2,0,anna.mueller@nordwind.de,anna.mueller@nordwind.de,0.0,1
+email,arial,20,dark,transparent:0.2,1,anna.mueller@nordwind.de,anna.mueller@nordwind.de,0.0,1
+email,arial,20,dark,redact:0,0,anna.mueller@nordwind.de,,1.0,0
+email,arial,20,dark,redact:0,1,anna.mueller@nordwind.de,,1.0,0
+email,menlo,14,dark,blur:2,0,anna.mueller@nordwind.de,anna.mueller@nordwind.de,0.0,1
+email,menlo,14,dark,blur:2,1,anna.mueller@nordwind.de,anna.mueller@nordwind.de,0.0,1
+email,menlo,14,dark,blur:4,0,anna.mueller@nordwind.de,anna.mueller@nordwind.de,0.0,1
+email,menlo,14,dark,blur:4,1,anna.mueller@nordwind.de,anna.mueller@nordwind.de,0.0,1
+email,menlo,14,dark,blur:8,0,anna.mueller@nordwind.de,djooczgfifu3a6urdwz3yra4,0.875,0
+email,menlo,14,dark,blur:8,1,anna.mueller@nordwind.de,djy4_q5z2r5y3@.dvdylqlr@,0.958,0
+email,menlo,14,dark,blur:12,0,anna.mueller@nordwind.de,g3lyu7xgxllmkao31y4vu2ix,0.917,0
+email,menlo,14,dark,blur:12,1,anna.mueller@nordwind.de,mu3just8u-93aa22ig31lya-,1.0,0
+email,menlo,14,dark,pixelate:4,0,anna.mueller@nordwind.de,anna.mueller@nordwimd.de,0.042,0
+email,menlo,14,dark,pixelate:4,1,anna.mueller@nordwind.de,anna.mueller@nordwimd.de,0.042,0
+email,menlo,14,dark,pixelate:8,0,anna.mueller@nordwind.de,a4jjsjw2ller@normum3qn3e,0.583,0
+email,menlo,14,dark,pixelate:8,1,anna.mueller@nordwind.de,a4jjj1y1ller@normum3qn3e,0.583,0
+email,menlo,14,dark,pixelate:12,0,anna.mueller@nordwind.de,64re3uf9ic54wa84ckfnbf3b,0.958,0
+email,menlo,14,dark,pixelate:12,1,anna.mueller@nordwind.de,64re3uf9ic54wa84ckfnbf3b,0.958,0
+email,menlo,14,dark,pixelate:16,0,anna.mueller@nordwind.de,dbfn4i8rg.0.@n0-@r0-04al,0.917,0
+email,menlo,14,dark,pixelate:16,1,anna.mueller@nordwind.de,dbfn4i8rg.0.@n0-@-0-04al,0.917,0
+email,menlo,14,dark,transparent:0.2,0,anna.mueller@nordwind.de,anna.mueller@nordwind.de,0.0,1
+email,menlo,14,dark,transparent:0.2,1,anna.mueller@nordwind.de,anna.mueller@nordwind.de,0.0,1
+email,menlo,14,dark,redact:0,0,anna.mueller@nordwind.de,,1.0,0
+email,menlo,14,dark,redact:0,1,anna.mueller@nordwind.de,,1.0,0
+email,menlo,20,dark,blur:2,0,anna.mueller@nordwind.de,anna.mueller@nordwind.de,0.0,1
+email,menlo,20,dark,blur:2,1,anna.mueller@nordwind.de,anna.mueller@nordwind.de,0.0,1
+email,menlo,20,dark,blur:4,0,anna.mueller@nordwind.de,anna.mueller@nordwind.de,0.0,1
+email,menlo,20,dark,blur:4,1,anna.mueller@nordwind.de,anna.mueller@nordwind.de,0.0,1
+email,menlo,20,dark,blur:8,0,anna.mueller@nordwind.de,anna.muelleidptx4av2erz@,0.542,0
+email,menlo,20,dark,blur:8,1,anna.mueller@nordwind.de,ao1a.muellar@ost4qrdzci0,0.542,0
+email,menlo,20,dark,blur:12,0,anna.mueller@nordwind.de,mva3_q5ju7tydmsi3qc3yvid,0.958,0
+email,menlo,20,dark,blur:12,1,anna.mueller@nordwind.de,miasiiqnli3iq6zi4ey3zulq,0.958,0
+email,menlo,20,dark,pixelate:4,0,anna.mueller@nordwind.de,anna.mueller@nordwind.de,0.0,1
+email,menlo,20,dark,pixelate:4,1,anna.mueller@nordwind.de,anna.mueller@nordwind.de,0.0,1
+email,menlo,20,dark,pixelate:8,0,anna.mueller@nordwind.de,anna.muelnin3nontwind-2e,0.333,0
+email,menlo,20,dark,pixelate:8,1,anna.mueller@nordwind.de,anna.muelnin3nontwind-2e,0.333,0
+email,menlo,20,dark,pixelate:12,0,anna.mueller@nordwind.de,anna.mueller@norbwinb.be,0.125,0
+email,menlo,20,dark,pixelate:12,1,anna.mueller@nordwind.de,anna.mueller@norbwinb.be,0.125,0
+email,menlo,20,dark,pixelate:16,0,anna.mueller@nordwind.de,annajra8ura3dopfcab4n_@u,0.833,0
+email,menlo,20,dark,pixelate:16,1,anna.mueller@nordwind.de,annajra8ura3dop1lpb4n_@u,0.833,0
+email,menlo,20,dark,transparent:0.2,0,anna.mueller@nordwind.de,anna.mueller@nordwind.de,0.0,1
+email,menlo,20,dark,transparent:0.2,1,anna.mueller@nordwind.de,anna.mueller@nordwind.de,0.0,1
+email,menlo,20,dark,redact:0,0,anna.mueller@nordwind.de,,1.0,0
+email,menlo,20,dark,redact:0,1,anna.mueller@nordwind.de,,1.0,0
+card,arial,14,dark,blur:2,0,4242 4242 4242 4242,4242 4242 4242 4242,0.0,1
+card,arial,14,dark,blur:2,1,4242 4242 4242 4242,4242 4242 4242 4242,0.0,1
+card,arial,14,dark,blur:4,0,4242 4242 4242 4242,4242 4242 4242 4242,0.0,1
+card,arial,14,dark,blur:4,1,4242 4242 4242 4242,4242 4242 4242 4242,0.0,1
+card,arial,14,dark,blur:8,0,4242 4242 4242 4242,2534 2453 4222 5343,0.579,0
+card,arial,14,dark,blur:8,1,4242 4242 4242 4242,2534 2253 2453 4257,0.632,0
+card,arial,14,dark,blur:12,0,4242 4242 4242 4242,46145 4491 9931 984,0.684,0
+card,arial,14,dark,blur:12,1,4242 4242 4242 4242,561431440 3535 3447,0.737,0
+card,arial,14,dark,pixelate:4,0,4242 4242 4242 4242,4242 4242 4242 4242,0.0,1
+card,arial,14,dark,pixelate:4,1,4242 4242 4242 4242,4242 4242 4242 4242,0.0,1
+card,arial,14,dark,pixelate:8,0,4242 4242 4242 4242,4202 42323444  4442,0.316,0
+card,arial,14,dark,pixelate:8,1,4242 4242 4242 4242,4202 42423444  4442,0.263,0
+card,arial,14,dark,pixelate:12,0,4242 4242 4242 4242,0333 4283  8 8 6 8 ,0.737,0
+card,arial,14,dark,pixelate:12,1,4242 4242 4242 4242,0353 428318 8 6 9 9,0.842,0
+card,arial,14,dark,pixelate:16,0,4242 4242 4242 4242,4633 878782 878  87,0.842,0
+card,arial,14,dark,pixelate:16,1,4242 4242 4242 4242,4633 878782 878  87,0.842,0
+card,arial,14,dark,transparent:0.2,0,4242 4242 4242 4242,4242 4242 4242 4242,0.0,1
+card,arial,14,dark,transparent:0.2,1,4242 4242 4242 4242,4242 4242 4242 4242,0.0,1
+card,arial,14,dark,redact:0,0,4242 4242 4242 4242,,1.0,0
+card,arial,14,dark,redact:0,1,4242 4242 4242 4242,,1.0,0
+card,arial,20,dark,blur:2,0,4242 4242 4242 4242,4242 4242 4242 4242,0.0,1
+card,arial,20,dark,blur:2,1,4242 4242 4242 4242,4242 4242 4242 4242,0.0,1
+card,arial,20,dark,blur:4,0,4242 4242 4242 4242,4242 4242 4242 4242,0.0,1
+card,arial,20,dark,blur:4,1,4242 4242 4242 4242,4242 4242 4242 4242,0.0,1
+card,arial,20,dark,blur:8,0,4242 4242 4242 4242,4242 4242 4242 4242,0.0,1
+card,arial,20,dark,blur:8,1,4242 4242 4242 4242,4242 4242 4242 4242,0.0,1
+card,arial,20,dark,blur:12,0,4242 4242 4242 4242,2403 2422 2323 0342,0.526,0
+card,arial,20,dark,blur:12,1,4242 4242 4242 4242,2422 2323 0345 3403,0.632,0
+card,arial,20,dark,pixelate:4,0,4242 4242 4242 4242,4242 4242 4242 4242,0.0,1
+card,arial,20,dark,pixelate:4,1,4242 4242 4242 4242,4242 4242 4242 4242,0.0,1
+card,arial,20,dark,pixelate:8,0,4242 4242 4242 4242,4242 4242 4242 0422,0.105,0
+card,arial,20,dark,pixelate:8,1,4242 4242 4242 4242,4242 4242 4242 0422,0.105,0
+card,arial,20,dark,pixelate:12,0,4242 4242 4242 4242,424444433424243447 ,0.526,0
+card,arial,20,dark,pixelate:12,1,4242 4242 4242 4242,42444443342424343  ,0.526,0
+card,arial,20,dark,pixelate:16,0,4242 4242 4242 4242,4224  8443 8 9418 8,0.737,0
+card,arial,20,dark,pixelate:16,1,4242 4242 4242 4242,4224  8443 8 9418 8,0.737,0
+card,arial,20,dark,transparent:0.2,0,4242 4242 4242 4242,4242 4242 4242 4242,0.0,1
+card,arial,20,dark,transparent:0.2,1,4242 4242 4242 4242,4242 4242 4242 4242,0.0,1
+card,arial,20,dark,redact:0,0,4242 4242 4242 4242,,1.0,0
+card,arial,20,dark,redact:0,1,4242 4242 4242 4242,,1.0,0
+card,menlo,14,dark,blur:2,0,4242 4242 4242 4242,4242 4242 4242 4242,0.0,1
+card,menlo,14,dark,blur:2,1,4242 4242 4242 4242,4242 4242 4242 4242,0.0,1
+card,menlo,14,dark,blur:4,0,4242 4242 4242 4242,4242 4242 4242 4242,0.0,1
+card,menlo,14,dark,blur:4,1,4242 4242 4242 4242,4242 4242 4242 4242,0.0,1
+card,menlo,14,dark,blur:8,0,4242 4242 4242 4242,4242 4242 4242 4242,0.0,1
+card,menlo,14,dark,blur:8,1,4242 4242 4242 4242,4242 4543 5441 9334,0.474,0
+card,menlo,14,dark,blur:12,0,4242 4242 4242 4242,5874 44731 682 3631,0.789,0
+card,menlo,14,dark,blur:12,1,4242 4242 4242 4242,5874 44731 682 3923,0.789,0
+card,menlo,14,dark,pixelate:4,0,4242 4242 4242 4242,4242 4242 4242 4242,0.0,1
+card,menlo,14,dark,pixelate:4,1,4242 4242 4242 4242,4242 4242 4242 4242,0.0,1
+card,menlo,14,dark,pixelate:8,0,4242 4242 4242 4242,4242 4242 4242 4242,0.0,1
+card,menlo,14,dark,pixelate:8,1,4242 4242 4242 4242,4242 4242 4242 4242,0.0,1
+card,menlo,14,dark,pixelate:12,0,4242 4242 4242 4242,59223 432 032347842,0.632,0
+card,menlo,14,dark,pixelate:12,1,4242 4242 4242 4242,94223 541 032347842,0.632,0
+card,menlo,14,dark,pixelate:16,0,4242 4242 4242 4242,463232383 181217161,0.789,0
+card,menlo,14,dark,pixelate:16,1,4242 4242 4242 4242,463232383 181517167,0.842,0
+card,menlo,14,dark,transparent:0.2,0,4242 4242 4242 4242,4242 4242 4242 4242,0.0,1
+card,menlo,14,dark,transparent:0.2,1,4242 4242 4242 4242,4242 4242 4242 4242,0.0,1
+card,menlo,14,dark,redact:0,0,4242 4242 4242 4242,,1.0,0
+card,menlo,14,dark,redact:0,1,4242 4242 4242 4242,,1.0,0
+card,menlo,20,dark,blur:2,0,4242 4242 4242 4242,4242 4242 4242 4242,0.0,1
+card,menlo,20,dark,blur:2,1,4242 4242 4242 4242,4242 4242 4242 4242,0.0,1
+card,menlo,20,dark,blur:4,0,4242 4242 4242 4242,4242 4242 4242 4242,0.0,1
+card,menlo,20,dark,blur:4,1,4242 4242 4242 4242,4242 4242 4242 4242,0.0,1
+card,menlo,20,dark,blur:8,0,4242 4242 4242 4242,4242 4242 4242 4242,0.0,1
+card,menlo,20,dark,blur:8,1,4242 4242 4242 4242,4242 4242 4242 4242,0.0,1
+card,menlo,20,dark,blur:12,0,4242 4242 4242 4242,4242 4242 4242 4242,0.0,1
+card,menlo,20,dark,blur:12,1,4242 4242 4242 4242,4254 4324 4324 4324,0.421,0
+card,menlo,20,dark,pixelate:4,0,4242 4242 4242 4242,4242 4242 4242 4242,0.0,1
+card,menlo,20,dark,pixelate:4,1,4242 4242 4242 4242,4242 4242 4242 4242,0.0,1
+card,menlo,20,dark,pixelate:8,0,4242 4242 4242 4242,4242 4242 4242 4242,0.0,1
+card,menlo,20,dark,pixelate:8,1,4242 4242 4242 4242,4242 4242 4242 4242,0.0,1
+card,menlo,20,dark,pixelate:12,0,4242 4242 4242 4242,4242 4242 4242 4242,0.0,1
+card,menlo,20,dark,pixelate:12,1,4242 4242 4242 4242,4242 4242 4242 4242,0.0,1
+card,menlo,20,dark,pixelate:16,0,4242 4242 4242 4242,424131414 04721 407,0.632,0
+card,menlo,20,dark,pixelate:16,1,4242 4242 4242 4242,424131414 04721 407,0.632,0
+card,menlo,20,dark,transparent:0.2,0,4242 4242 4242 4242,4242 4242 4242 4242,0.0,1
+card,menlo,20,dark,transparent:0.2,1,4242 4242 4242 4242,4242 4242 4242 4242,0.0,1
+card,menlo,20,dark,redact:0,0,4242 4242 4242 4242,,1.0,0
+card,menlo,20,dark,redact:0,1,4242 4242 4242 4242,,1.0,0
+iban,arial,14,dark,blur:2,0,DE89 3704 0044 0532 0130 00,DE89 3704 0044 0532 0130 00,0.0,1
+iban,arial,14,dark,blur:2,1,DE89 3704 0044 0532 0130 00,DE89 3704 0044 0532 0130 00,0.0,1
+iban,arial,14,dark,blur:4,0,DE89 3704 0044 0532 0130 00,DE89 3704 0044 0532 0130 00,0.0,1
+iban,arial,14,dark,blur:4,1,DE89 3704 0044 0532 0130 00,DE89 3704 0044 0532 0130 00,0.0,1
+iban,arial,14,dark,blur:8,0,DE89 3704 0044 0532 0130 00,D8ZIG IP5J16IA142S3 X722I W,0.889,0
+iban,arial,14,dark,blur:8,1,DE89 3704 0044 0532 0130 00,D8ZIG IIPIJI BN1JN331JV331Q,0.889,0
+iban,arial,14,dark,blur:12,0,DE89 3704 0044 0532 0130 00,WMIJ72V33XJ39J12M T33JO7 1I,0.926,0
+iban,arial,14,dark,blur:12,1,DE89 3704 0044 0532 0130 00,WM31I4JT84 IB3T33QT 2W14 Y ,0.889,0
+iban,arial,14,dark,pixelate:4,0,DE89 3704 0044 0532 0130 00,06 89 3II34IIX44 G8Z1U130 0,0.593,0
+iban,arial,14,dark,pixelate:4,1,DE89 3704 0044 0532 0130 00,06 89 3II34IIX44 G2Z1U130 0,0.593,0
+iban,arial,14,dark,pixelate:8,0,DE89 3704 0044 0532 0130 00,BHR43754I X42I Z5Z33T3XI 0I,0.741,0
+iban,arial,14,dark,pixelate:8,1,DE89 3704 0044 0532 0130 00,BHR43702I X42I X5033T49I XI,0.778,0
+iban,arial,14,dark,pixelate:12,0,DE89 3704 0044 0532 0130 00,RWWX W2 B RA WQS D DX W   A,0.889,0
+iban,arial,14,dark,pixelate:12,1,DE89 3704 0044 0532 0130 00,RWWX WF BWA WR 8 GQX W   BA,0.889,0
+iban,arial,14,dark,pixelate:16,0,DE89 3704 0044 0532 0130 00,WEW W W BLW W BLG  M WJ   J,0.852,0
+iban,arial,14,dark,pixelate:16,1,DE89 3704 0044 0532 0130 00,WEW W W BLM MI WW  M WI1   ,0.889,0
+iban,arial,14,dark,transparent:0.2,0,DE89 3704 0044 0532 0130 00,DE89 3704 0044 0532 0130 00,0.0,1
+iban,arial,14,dark,transparent:0.2,1,DE89 3704 0044 0532 0130 00,DE89 3704 0044 0532 0130 00,0.0,1
+iban,arial,14,dark,redact:0,0,DE89 3704 0044 0532 0130 00,,1.0,0
+iban,arial,14,dark,redact:0,1,DE89 3704 0044 0532 0130 00,,1.0,0
+iban,arial,20,dark,blur:2,0,DE89 3704 0044 0532 0130 00,DE89 3704 0044 0532 0130 00,0.0,1
+iban,arial,20,dark,blur:2,1,DE89 3704 0044 0532 0130 00,DE89 3704 0044 0532 0130 00,0.0,1
+iban,arial,20,dark,blur:4,0,DE89 3704 0044 0532 0130 00,DE89 3704 0044 0532 0130 00,0.0,1
+iban,arial,20,dark,blur:4,1,DE89 3704 0044 0532 0130 00,DE89 3704 0044 0532 0130 00,0.0,1
+iban,arial,20,dark,blur:8,0,DE89 3704 0044 0532 0130 00,DE89 3704 0044 0532 01IIS 8,0.185,0
+iban,arial,20,dark,blur:8,1,DE89 3704 0044 0532 0130 00,D659I IIF24 9D4I 9SI213154 ,0.704,0
+iban,arial,20,dark,blur:12,0,DE89 3704 0044 0532 0130 00,DBI9X1I97IJIIMI QIIQVJ7SJW1,0.926,0
+iban,arial,20,dark,blur:12,1,DE89 3704 0044 0532 0130 00,M9ZG13PIJ4IIIN13EOJYI3AV5  ,0.926,0
+iban,arial,20,dark,pixelate:4,0,DE89 3704 0044 0532 0130 00,DE89 3704 0044 0532 0130 00,0.0,1
+iban,arial,20,dark,pixelate:4,1,DE89 3704 0044 0532 0130 00,DE89 3704 0044 0532 0130 00,0.0,1
+iban,arial,20,dark,pixelate:8,0,DE89 3704 0044 0532 0130 00,M5BC37OX3DJ0 IR40 DI M MI  ,0.852,0
+iban,arial,20,dark,pixelate:8,1,DE89 3704 0044 0532 0130 00,M5BC37OX3DJ0 IR40 DI M MI  ,0.852,0
+iban,arial,20,dark,pixelate:12,0,DE89 3704 0044 0532 0130 00,8E6SI XK43 8243 83A37XXVS  ,0.815,0
+iban,arial,20,dark,pixelate:12,1,DE89 3704 0044 0532 0130 00,8E6SI SS4J 8423 8X4V7XX3S  ,0.815,0
+iban,arial,20,dark,pixelate:16,0,DE89 3704 0044 0532 0130 00,BIMB CEI4 MQA BW2 8 O0 MI  ,0.778,0
+iban,arial,20,dark,pixelate:16,1,DE89 3704 0044 0532 0130 00,BIMB CEI4 MQA BW2 8 O0 MI  ,0.778,0
+iban,arial,20,dark,transparent:0.2,0,DE89 3704 0044 0532 0130 00,DE89 3704 0044 0532 0130 00,0.0,1
+iban,arial,20,dark,transparent:0.2,1,DE89 3704 0044 0532 0130 00,DE89 3704 0044 0532 0130 00,0.0,1
+iban,arial,20,dark,redact:0,0,DE89 3704 0044 0532 0130 00,,1.0,0
+iban,arial,20,dark,redact:0,1,DE89 3704 0044 0532 0130 00,,1.0,0
+iban,menlo,14,dark,blur:2,0,DE89 3704 0044 0532 0130 00,DE89 3704 0044 0532 0130 00,0.0,1
+iban,menlo,14,dark,blur:2,1,DE89 3704 0044 0532 0130 00,DE89 3704 0044 0532 0130 00,0.0,1
+iban,menlo,14,dark,blur:4,0,DE89 3704 0044 0532 0130 00,DE89 3704 0044 0532 0130 00,0.0,1
+iban,menlo,14,dark,blur:4,1,DE89 3704 0044 0532 0130 00,DE89 3704 0044 0532 0130 00,0.0,1
+iban,menlo,14,dark,blur:8,0,DE89 3704 0044 0532 0130 00,RQ49 Z704 MW93 MZ33 033E7JN,0.593,0
+iban,menlo,14,dark,blur:8,1,DE89 3704 0044 0532 0130 00,RQ49 Z78O 00XY7JA8 B NH7J49,0.778,0
+iban,menlo,14,dark,blur:12,0,DE89 3704 0044 0532 0130 00,RB33Y WA47TBQE RO1J7JJQB 80,0.852,0
+iban,menlo,14,dark,blur:12,1,DE89 3704 0044 0532 0130 00,RB3I5 R9O77QN3 R9371 NRLTZ0,0.889,0
+iban,menlo,14,dark,pixelate:4,0,DE89 3704 0044 0532 0130 00,DE89 3704 0044 0532 0130 00,0.0,1
+iban,menlo,14,dark,pixelate:4,1,DE89 3704 0044 0532 0130 00,DE89 3704 0044 0532 0130 00,0.0,1
+iban,menlo,14,dark,pixelate:8,0,DE89 3704 0044 0532 0130 00,8B39 3T04 0044 05X2 NUJDJ4M,0.444,0
+iban,menlo,14,dark,pixelate:8,1,DE89 3704 0044 0532 0130 00,8B39 3T04 0044 0VZ2 NHJ0J4M,0.444,0
+iban,menlo,14,dark,pixelate:12,0,DE89 3704 0044 0532 0130 00,Q0FU7 EB4 N0WL13ZQJ MZHO1JM,0.852,0
+iban,menlo,14,dark,pixelate:12,1,DE89 3704 0044 0532 0130 00,Q0FU7 EB4 N0WL13ZQJ MZHO1JM,0.852,0
+iban,menlo,14,dark,pixelate:16,0,DE89 3704 0044 0532 0130 00,WNJAJLJMJC3N3PJQJHJLJ83BI8I,0.963,0
+iban,menlo,14,dark,pixelate:16,1,DE89 3704 0044 0532 0130 00,WNJAJLJMJC3N3PJQJHJLJ83BIBI,0.963,0
+iban,menlo,14,dark,transparent:0.2,0,DE89 3704 0044 0532 0130 00,DE89 3704 0044 0532 0130 00,0.0,1
+iban,menlo,14,dark,transparent:0.2,1,DE89 3704 0044 0532 0130 00,DE89 3704 0044 0532 0130 00,0.0,1
+iban,menlo,14,dark,redact:0,0,DE89 3704 0044 0532 0130 00,,1.0,0
+iban,menlo,14,dark,redact:0,1,DE89 3704 0044 0532 0130 00,,1.0,0
+iban,menlo,20,dark,blur:2,0,DE89 3704 0044 0532 0130 00,DE89 3704 0044 0532 0130 00,0.0,1
+iban,menlo,20,dark,blur:2,1,DE89 3704 0044 0532 0130 00,DE89 3704 0044 0532 0130 00,0.0,1
+iban,menlo,20,dark,blur:4,0,DE89 3704 0044 0532 0130 00,DE89 3704 0044 0532 0130 00,0.0,1
+iban,menlo,20,dark,blur:4,1,DE89 3704 0044 0532 0130 00,DE89 3704 0044 0532 0130 00,0.0,1
+iban,menlo,20,dark,blur:8,0,DE89 3704 0044 0532 0130 00,D699 3T04 0044 0532 01Z0 00,0.148,0
+iban,menlo,20,dark,blur:8,1,DE89 3704 0044 0532 0130 00,D699 3T04 0044 0532 01Z0 00,0.148,0
+iban,menlo,20,dark,blur:12,0,DE89 3704 0044 0532 0130 00,RQ4O X7DD 0B97JJ4B B NDJ76Z,0.852,0
+iban,menlo,20,dark,blur:12,1,DE89 3704 0044 0532 0130 00,RQ4O G78K 0B67JJ4B B NDJ7UA,0.852,0
+iban,menlo,20,dark,pixelate:4,0,DE89 3704 0044 0532 0130 00,DE89 3704 0044 0532 0130 00,0.0,1
+iban,menlo,20,dark,pixelate:4,1,DE89 3704 0044 0532 0130 00,DE89 3704 0044 0532 0130 00,0.0,1
+iban,menlo,20,dark,pixelate:8,0,DE89 3704 0044 0532 0130 00,DB39 3704 0044 0532 0130 00,0.074,0
+iban,menlo,20,dark,pixelate:8,1,DE89 3704 0044 0532 0130 00,DB39 3704 0044 0532 0130 00,0.074,0
+iban,menlo,20,dark,pixelate:12,0,DE89 3704 0044 0532 0130 00,DE89 3704 0044 0532 0130 00,0.0,1
+iban,menlo,20,dark,pixelate:12,1,DE89 3704 0044 0532 0130 00,DE89 3704 0044 0532 0130 00,0.0,1
+iban,menlo,20,dark,pixelate:16,0,DE89 3704 0044 0532 0130 00,WH3HJ7E3D 00ULIJE6I 0U30 00,0.63,0
+iban,menlo,20,dark,pixelate:16,1,DE89 3704 0044 0532 0130 00,WH3HJ7E3D 00ULIJE6I 0U30 00,0.63,0
+iban,menlo,20,dark,transparent:0.2,0,DE89 3704 0044 0532 0130 00,DE89 3704 0044 0532 0130 00,0.0,1
+iban,menlo,20,dark,transparent:0.2,1,DE89 3704 0044 0532 0130 00,DE89 3704 0044 0532 0130 00,0.0,1
+iban,menlo,20,dark,redact:0,0,DE89 3704 0044 0532 0130 00,,1.0,0
+iban,menlo,20,dark,redact:0,1,DE89 3704 0044 0532 0130 00,,1.0,0
+phone,arial,14,dark,blur:2,0,+49 170 555 0148,+49 170 555 0148,0.0,1
+phone,arial,14,dark,blur:2,1,+49 170 555 0148,+49 170 555 0148,0.0,1
+phone,arial,14,dark,blur:4,0,+49 170 555 0148,+49 170 555 0148,0.0,1
+phone,arial,14,dark,blur:4,1,+49 170 555 0148,+49 170 555 0148,0.0,1
+phone,arial,14,dark,blur:8,0,+49 170 555 0148,1341 45 559 3742,0.625,0
+phone,arial,14,dark,blur:8,1,+49 170 555 0148,1341 575 86+7251,0.812,0
+phone,arial,14,dark,blur:12,0,+49 170 555 0148,4133111853 39++5,0.875,0
+phone,arial,14,dark,blur:12,1,+49 170 555 0148,47+9+119917343 7,0.938,0
+phone,arial,14,dark,pixelate:4,0,+49 170 555 0148,+49 170 555 0148,0.0,1
+phone,arial,14,dark,pixelate:4,1,+49 170 555 0148,+49 170 555 0148,0.0,1
+phone,arial,14,dark,pixelate:8,0,+49 170 555 0148,4 6+153758014 61,0.75,0
+phone,arial,14,dark,pixelate:8,1,+49 170 555 0148,4 6+153783014 61,0.812,0
+phone,arial,14,dark,pixelate:12,0,+49 170 555 0148,8 8 5  83+8374  ,0.875,0
+phone,arial,14,dark,pixelate:12,1,+49 170 555 0148,8 8 5  83+8374  ,0.875,0
+phone,arial,14,dark,pixelate:16,0,+49 170 555 0148,3679  6+ 666+877,0.875,0
+phone,arial,14,dark,pixelate:16,1,+49 170 555 0148,3679  6+ 666+877,0.875,0
+phone,arial,14,dark,transparent:0.2,0,+49 170 555 0148,+49 170 555 0148,0.0,1
+phone,arial,14,dark,transparent:0.2,1,+49 170 555 0148,+49 170 555 0148,0.0,1
+phone,arial,14,dark,redact:0,0,+49 170 555 0148,,1.0,0
+phone,arial,14,dark,redact:0,1,+49 170 555 0148,,1.0,0
+phone,arial,20,dark,blur:2,0,+49 170 555 0148,+49 170 555 0148,0.0,1
+phone,arial,20,dark,blur:2,1,+49 170 555 0148,+49 170 555 0148,0.0,1
+phone,arial,20,dark,blur:4,0,+49 170 555 0148,+49 170 555 0148,0.0,1
+phone,arial,20,dark,blur:4,1,+49 170 555 0148,+49 170 555 0148,0.0,1
+phone,arial,20,dark,blur:8,0,+49 170 555 0148,+49 170 555 0129,0.125,0
+phone,arial,20,dark,blur:8,1,+49 170 555 0148,+49 170 55013164,0.312,0
+phone,arial,20,dark,blur:12,0,+49 170 555 0148,134113742571247 ,0.875,0
+phone,arial,20,dark,blur:12,1,+49 170 555 0148,144113734813 85 ,0.812,0
+phone,arial,20,dark,pixelate:4,0,+49 170 555 0148,+49 170 555 0148,0.0,1
+phone,arial,20,dark,pixelate:4,1,+49 170 555 0148,+49 170 555 0148,0.0,1
+phone,arial,20,dark,pixelate:8,0,+49 170 555 0148,+03 170138 31381,0.562,0
+phone,arial,20,dark,pixelate:8,1,+49 170 555 0148,+03 170138 31381,0.562,0
+phone,arial,20,dark,pixelate:12,0,+49 170 555 0148,+291 707583 39 8,0.562,0
+phone,arial,20,dark,pixelate:12,1,+49 170 555 0148,+291 707383 32 8,0.625,0
+phone,arial,20,dark,pixelate:16,0,+49 170 555 0148,136 3 8 5 8515 8,0.75,0
+phone,arial,20,dark,pixelate:16,1,+49 170 555 0148,146 3 8 5 8515 8,0.688,0
+phone,arial,20,dark,transparent:0.2,0,+49 170 555 0148,+49 170 555 0148,0.0,1
+phone,arial,20,dark,transparent:0.2,1,+49 170 555 0148,+49 170 555 0148,0.0,1
+phone,arial,20,dark,redact:0,0,+49 170 555 0148,,1.0,0
+phone,arial,20,dark,redact:0,1,+49 170 555 0148,,1.0,0
+phone,menlo,14,dark,blur:2,0,+49 170 555 0148,+49 170 555 0148,0.0,1
+phone,menlo,14,dark,blur:2,1,+49 170 555 0148,+49 170 555 0148,0.0,1
+phone,menlo,14,dark,blur:4,0,+49 170 555 0148,+49 170 555 0148,0.0,1
+phone,menlo,14,dark,blur:4,1,+49 170 555 0148,+49 170 555 0148,0.0,1
+phone,menlo,14,dark,blur:8,0,+49 170 555 0148,714+ 09 911+7867,0.875,0
+phone,menlo,14,dark,blur:8,1,+49 170 555 0148,733+ 09 937+3492,0.938,0
+phone,menlo,14,dark,blur:12,0,+49 170 555 0148,51+9 445 85+7288,0.75,0
+phone,menlo,14,dark,blur:12,1,+49 170 555 0148,5+55 947++97+304,0.812,0
+phone,menlo,14,dark,pixelate:4,0,+49 170 555 0148,+49 170 555 0148,0.0,1
+phone,menlo,14,dark,pixelate:4,1,+49 170 555 0148,+49 170 555 0148,0.0,1
+phone,menlo,14,dark,pixelate:8,0,+49 170 555 0148,+49 170 555 0648,0.062,0
+phone,menlo,14,dark,pixelate:8,1,+49 170 555 0148,+49 170 555 0648,0.062,0
+phone,menlo,14,dark,pixelate:12,0,+49 170 555 0148,718 4701 8234638,0.75,0
+phone,menlo,14,dark,pixelate:12,1,+49 170 555 0148,718 4707 85 0638,0.562,0
+phone,menlo,14,dark,pixelate:16,0,+49 170 555 0148,147 8+0 0+5 0863,0.562,0
+phone,menlo,14,dark,pixelate:16,1,+49 170 555 0148,147 8+0 0+5 0863,0.562,0
+phone,menlo,14,dark,transparent:0.2,0,+49 170 555 0148,+49 170 555 0148,0.0,1
+phone,menlo,14,dark,transparent:0.2,1,+49 170 555 0148,+49 170 555 0148,0.0,1
+phone,menlo,14,dark,redact:0,0,+49 170 555 0148,,1.0,0
+phone,menlo,14,dark,redact:0,1,+49 170 555 0148,,1.0,0
+phone,menlo,20,dark,blur:2,0,+49 170 555 0148,+49 170 555 0148,0.0,1
+phone,menlo,20,dark,blur:2,1,+49 170 555 0148,+49 170 555 0148,0.0,1
+phone,menlo,20,dark,blur:4,0,+49 170 555 0148,+49 170 555 0148,0.0,1
+phone,menlo,20,dark,blur:4,1,+49 170 555 0148,+49 170 555 0148,0.0,1
+phone,menlo,20,dark,blur:8,0,+49 170 555 0148,+49 170 555 0148,0.0,1
+phone,menlo,20,dark,blur:8,1,+49 170 555 0148,+49 170 555 0148,0.0,1
+phone,menlo,20,dark,blur:12,0,+49 170 555 0148,714+ 09 911+7663,0.875,0
+phone,menlo,20,dark,blur:12,1,+49 170 555 0148,714+ 09 911+7663,0.875,0
+phone,menlo,20,dark,pixelate:4,0,+49 170 555 0148,+49 170 555 0148,0.0,1
+phone,menlo,20,dark,pixelate:4,1,+49 170 555 0148,+49 170 555 0148,0.0,1
+phone,menlo,20,dark,pixelate:8,0,+49 170 555 0148,+49 139 555 0148,0.125,0
+phone,menlo,20,dark,pixelate:8,1,+49 170 555 0148,+49 139 555 0148,0.125,0
+phone,menlo,20,dark,pixelate:12,0,+49 170 555 0148,+49 170 555 0148,0.0,1
+phone,menlo,20,dark,pixelate:12,1,+49 170 555 0148,+49 170 555 0148,0.0,1
+phone,menlo,20,dark,pixelate:16,0,+49 170 555 0148,4+97 907 6317403,0.812,0
+phone,menlo,20,dark,pixelate:16,1,+49 170 555 0148,4+97 907 6317403,0.812,0
+phone,menlo,20,dark,transparent:0.2,0,+49 170 555 0148,+49 170 555 0148,0.0,1
+phone,menlo,20,dark,transparent:0.2,1,+49 170 555 0148,+49 170 555 0148,0.0,1
+phone,menlo,20,dark,redact:0,0,+49 170 555 0148,,1.0,0
+phone,menlo,20,dark,redact:0,1,+49 170 555 0148,,1.0,0
+apikey,arial,14,dark,blur:2,0,sk_live_51H8xQ2Ab9ZfK3mN7pL,sk_live_51H8xQ2Ab9ZfK3mN7pL,0.0,1
+apikey,arial,14,dark,blur:2,1,sk_live_51H8xQ2Ab9ZfK3mN7pL,sk_live_51H8xQ2Ab9ZfK3mN7pL,0.0,1
+apikey,arial,14,dark,blur:4,0,sk_live_51H8xQ2Ab9ZfK3mN7pL,sk_live_51H8xQ2AblIiIiffUIx,0.37,0
+apikey,arial,14,dark,blur:4,1,sk_live_51H8xQ2Ab9ZfK3mN7pL,sk_live_51Hllirii2ii2kiIlZl,0.593,0
+apikey,arial,14,dark,blur:8,0,sk_live_51H8xQ2Ab9ZfK3mN7pL,Qi_dmr_W1IjRciiiWs908ISr3QI,0.926,0
+apikey,arial,14,dark,blur:8,1,sk_live_51H8xQ2Ab9ZfK3mN7pL,Qi_QJr_iGTiiBoiIlQZii99IIG4,0.926,0
+apikey,arial,14,dark,blur:12,0,sk_live_51H8xQ2Ab9ZfK3mN7pL,Qa_iy3J_tiiIifTMgJirIfllWIW,0.926,0
+apikey,arial,14,dark,blur:12,1,sk_live_51H8xQ2Ab9ZfK3mN7pL,Qoi_iW1_iliW9UijJRQMiIiJW3r,0.926,0
+apikey,arial,14,dark,pixelate:4,0,sk_live_51H8xQ2Ab9ZfK3mN7pL,sk_live_51I6toI32AtiIliJlfl,0.63,0
+apikey,arial,14,dark,pixelate:4,1,sk_live_51H8xQ2Ab9ZfK3mN7pL,sk_live_51I6toI32AtiIliJlfl,0.63,0
+apikey,arial,14,dark,pixelate:8,0,sk_live_51H8xQ2Ab9ZfK3mN7pL,iA_4ouii1ST8Ad23bZb83h45e0b,0.815,0
+apikey,arial,14,dark,pixelate:8,1,sk_live_51H8xQ2Ab9ZfK3mN7pL,lA_4ouii1ST8Ad23bZb83h45kXd,0.815,0
+apikey,arial,14,dark,pixelate:12,0,sk_live_51H8xQ2Ab9ZfK3mN7pL,RAiTG_mmWGWWWWWQWQX_i_aaaaa,1.0,0
+apikey,arial,14,dark,pixelate:12,1,sk_live_51H8xQ2Ab9ZfK3mN7pL,RiYWTrXJYWQWWQWQWWQX_ii1aaa,0.963,0
+apikey,arial,14,dark,pixelate:16,0,sk_live_51H8xQ2Ab9ZfK3mN7pL,fB_BvGiTCWtWrWfWrMfWiWrWe__,0.926,0
+apikey,arial,14,dark,pixelate:16,1,sk_live_51H8xQ2Ab9ZfK3mN7pL,fB_BvGiTCWtWrWfMiiWfWiWiWT_,0.926,0
+apikey,arial,14,dark,transparent:0.2,0,sk_live_51H8xQ2Ab9ZfK3mN7pL,sk_live_51H8xQ2Ab9ZfK3mN7pL,0.0,1
+apikey,arial,14,dark,transparent:0.2,1,sk_live_51H8xQ2Ab9ZfK3mN7pL,sk_live_51H8xQ2Ab9ZfK3mN7pL,0.0,1
+apikey,arial,14,dark,redact:0,0,sk_live_51H8xQ2Ab9ZfK3mN7pL,,1.0,0
+apikey,arial,14,dark,redact:0,1,sk_live_51H8xQ2Ab9ZfK3mN7pL,,1.0,0
+apikey,arial,20,dark,blur:2,0,sk_live_51H8xQ2Ab9ZfK3mN7pL,sk_live_51H8xQ2Ab9ZfK3mN7pL,0.0,1
+apikey,arial,20,dark,blur:2,1,sk_live_51H8xQ2Ab9ZfK3mN7pL,sk_live_51H8xQ2Ab9ZfK3mN7pL,0.0,1
+apikey,arial,20,dark,blur:4,0,sk_live_51H8xQ2Ab9ZfK3mN7pL,sk_live_51H8xQ2Ab9ZfK3mN7pL,0.0,1
+apikey,arial,20,dark,blur:4,1,sk_live_51H8xQ2Ab9ZfK3mN7pL,sk_live_51H8xQ2Ab9ZfK3mN7pL,0.0,1
+apikey,arial,20,dark,blur:8,0,sk_live_51H8xQ2Ab9ZfK3mN7pL,dz_0vz_91II9txtZafiiiIjR9VZ,0.889,0
+apikey,arial,20,dark,blur:8,1,sk_live_51H8xQ2Ab9ZfK3mN7pL,dz_0vz_91II9txtlZeNlijfRA3x,0.889,0
+apikey,arial,20,dark,blur:12,0,sk_live_51H8xQ2Ab9ZfK3mN7pL,Z_pYyJ_RVil8qIiifQefl8DX4zt,0.889,0
+apikey,arial,20,dark,blur:12,1,sk_live_51H8xQ2Ab9ZfK3mN7pL,Z_pYyJ_RriIilMyi8OiIj8DWwGf,0.963,0
+apikey,arial,20,dark,pixelate:4,0,sk_live_51H8xQ2Ab9ZfK3mN7pL,sk_live_51H8xQ2Ab9ZfK3rxN7p,0.111,0
+apikey,arial,20,dark,pixelate:4,1,sk_live_51H8xQ2Ab9ZfK3mN7pL,sk_live_51H8xQ2Ab9ZfK3rxN7p,0.111,0
+apikey,arial,20,dark,pixelate:8,0,sk_live_51H8xQ2Ab9ZfK3mN7pL,sk_ltxs_5ITf5AkQQr3ZlBt3r3O,0.778,0
+apikey,arial,20,dark,pixelate:8,1,sk_live_51H8xQ2Ab9ZfK3mN7pL,sk_ltxs_5ITf5AkQQr3ZlEc24N7,0.741,0
+apikey,arial,20,dark,pixelate:12,0,sk_live_51H8xQ2Ab9ZfK3mN7pL,pLJme_XSK6C2AZbS5SXhX5AyIi1,0.926,0
+apikey,arial,20,dark,pixelate:12,1,sk_live_51H8xQ2Ab9ZfK3mN7pL,pLJme_XSK6C2AZ2S5SXhX5AyIi1,0.963,0
+apikey,arial,20,dark,pixelate:16,0,sk_live_51H8xQ2Ab9ZfK3mN7pL,Gar4ryrUTrRAiQGQMROWGHGr_1a,0.963,0
+apikey,arial,20,dark,pixelate:16,1,sk_live_51H8xQ2Ab9ZfK3mN7pL,Gar4ryrUTrRAiQGQMROWGHQr_1a,0.963,0
+apikey,arial,20,dark,transparent:0.2,0,sk_live_51H8xQ2Ab9ZfK3mN7pL,sk_live_51H8xQ2Ab9ZfK3mN7pL,0.0,1
+apikey,arial,20,dark,transparent:0.2,1,sk_live_51H8xQ2Ab9ZfK3mN7pL,sk_live_51H8xQ2Ab9ZfK3mN7pL,0.0,1
+apikey,arial,20,dark,redact:0,0,sk_live_51H8xQ2Ab9ZfK3mN7pL,,1.0,0
+apikey,arial,20,dark,redact:0,1,sk_live_51H8xQ2Ab9ZfK3mN7pL,,1.0,0
+apikey,menlo,14,dark,blur:2,0,sk_live_51H8xQ2Ab9ZfK3mN7pL,sk_live_51H8xQ2Ab9ZfK3mN7pL,0.0,1
+apikey,menlo,14,dark,blur:2,1,sk_live_51H8xQ2Ab9ZfK3mN7pL,sk_live_51H8xQ2Ab9ZfK3mN7pL,0.0,1
+apikey,menlo,14,dark,blur:4,0,sk_live_51H8xQ2Ab9ZfK3mN7pL,sk_live_51H8xQ2Ab9ZfK3mN7pL,0.0,1
+apikey,menlo,14,dark,blur:4,1,sk_live_51H8xQ2Ab9ZfK3mN7pL,sk_live_51H8xQ2Ab9ZfK3mN7pL,0.0,1
+apikey,menlo,14,dark,blur:8,0,sk_live_51H8xQ2Ab9ZfK3mN7pL,eic_5Lsn_RR3Qu9b9d4T83QQ9sa,0.852,0
+apikey,menlo,14,dark,blur:8,1,sk_live_51H8xQ2Ab9ZfK3mN7pL,eic_5Ljn_MXdOzWZdXX5V9q0Fqu,0.963,0
+apikey,menlo,14,dark,blur:12,0,sk_live_51H8xQ2Ab9ZfK3mN7pL,H_JcrJg_T3NtgOVVgQT939g8PZv,0.963,0
+apikey,menlo,14,dark,blur:12,1,sk_live_51H8xQ2Ab9ZfK3mN7pL,H_JlrjyZ_VH04fqWZX58T4HBg7J,0.926,0
+apikey,menlo,14,dark,pixelate:4,0,sk_live_51H8xQ2Ab9ZfK3mN7pL,sk_live_51H8xQ2Ab9ZfK3HH7pL,0.074,0
+apikey,menlo,14,dark,pixelate:4,1,sk_live_51H8xQ2Ab9ZfK3mN7pL,sk_live_51H8xQ2Ab9ZfK3HH7pL,0.074,0
+apikey,menlo,14,dark,pixelate:8,0,sk_live_51H8xQ2Ab9ZfK3mN7pL,4u_lIj2_51H8xQ2mmHUHHqHQd4c,0.63,0
+apikey,menlo,14,dark,pixelate:8,1,sk_live_51H8xQ2Ab9ZfK3mN7pL,4u_lIj2_51H8xQ2mmHUHHqHQd4c,0.63,0
+apikey,menlo,14,dark,pixelate:12,0,sk_live_51H8xQ2Ab9ZfK3mN7pL,gJ_l3uCjJiN4HA0doB3sQZHB0Jc,0.926,0
+apikey,menlo,14,dark,pixelate:12,1,sk_live_51H8xQ2Ab9ZfK3mN7pL,gJ_l3uCjJiN4HA0doB3sQZHB0Jc,0.926,0
+apikey,menlo,14,dark,pixelate:16,0,sk_live_51H8xQ2Ab9ZfK3mN7pL,dYJrJbJcJBJM4B4MJBJBJQ3M40_,1.0,0
+apikey,menlo,14,dark,pixelate:16,1,sk_live_51H8xQ2Ab9ZfK3mN7pL,dYJrJbJcJBJM4B4MJBJBJQ3M40_,1.0,0
+apikey,menlo,14,dark,transparent:0.2,0,sk_live_51H8xQ2Ab9ZfK3mN7pL,sk_live_51H8xQ2Ab9ZfK3mN7pL,0.0,1
+apikey,menlo,14,dark,transparent:0.2,1,sk_live_51H8xQ2Ab9ZfK3mN7pL,sk_live_51H8xQ2Ab9ZfK3mN7pL,0.0,1
+apikey,menlo,14,dark,redact:0,0,sk_live_51H8xQ2Ab9ZfK3mN7pL,,1.0,0
+apikey,menlo,14,dark,redact:0,1,sk_live_51H8xQ2Ab9ZfK3mN7pL,,1.0,0
+apikey,menlo,20,dark,blur:2,0,sk_live_51H8xQ2Ab9ZfK3mN7pL,sk_live_51H8xQ2Ab9ZfK3mN7pL,0.0,1
+apikey,menlo,20,dark,blur:2,1,sk_live_51H8xQ2Ab9ZfK3mN7pL,sk_live_51H8xQ2Ab9ZfK3mN7pL,0.0,1
+apikey,menlo,20,dark,blur:4,0,sk_live_51H8xQ2Ab9ZfK3mN7pL,sk_live_51H8xQ2Ab9ZfK3mN7pL,0.0,1
+apikey,menlo,20,dark,blur:4,1,sk_live_51H8xQ2Ab9ZfK3mN7pL,sk_live_51H8xQ2Ab9ZfK3mN7pL,0.0,1
+apikey,menlo,20,dark,blur:8,0,sk_live_51H8xQ2Ab9ZfK3mN7pL,no_live_53d6kdG4D4GTDIWWYp2,0.704,0
+apikey,menlo,20,dark,blur:8,1,sk_live_51H8xQ2Ab9ZfK3mN7pL,no_live_53d6kdG4D4GTKZbNtby,0.667,0
+apikey,menlo,20,dark,blur:12,0,sk_live_51H8xQ2Ab9ZfK3mN7pL,d_E_rW_jn18OaSbUOd43FQdWXIy,0.889,0
+apikey,menlo,20,dark,blur:12,1,sk_live_51H8xQ2Ab9ZfK3mN7pL,d_E_rW_j2iR82q94AQt9F9gR9sy,0.926,0
+apikey,menlo,20,dark,pixelate:4,0,sk_live_51H8xQ2Ab9ZfK3mN7pL,sk_live_51H8xQ2Ab9ZfK3mN7pL,0.0,1
+apikey,menlo,20,dark,pixelate:4,1,sk_live_51H8xQ2Ab9ZfK3mN7pL,sk_live_51H8xQ2Ab9ZfK3mN7pL,0.0,1
+apikey,menlo,20,dark,pixelate:8,0,sk_live_51H8xQ2Ab9ZfK3mN7pL,sk_liux_5mT8xQ2AD9ZfK3WWdiL,0.333,0
+apikey,menlo,20,dark,pixelate:8,1,sk_live_51H8xQ2Ab9ZfK3mN7pL,sk_liux_5mT8xQ2AD9ZfK3WWdiL,0.333,0
+apikey,menlo,20,dark,pixelate:12,0,sk_live_51H8xQ2Ab9ZfK3mN7pL,sk_live_51H8xQ2Ab9ZfK3mN7pL,0.0,1
+apikey,menlo,20,dark,pixelate:12,1,sk_live_51H8xQ2Ab9ZfK3mN7pL,sk_live_51H8xQ2Ab9ZfK3mN7pL,0.0,1
+apikey,menlo,20,dark,pixelate:16,0,sk_live_51H8xQ2Ab9ZfK3mN7pL,3w_2JLwInJ09Ub0JAW3HtB1NSgl,0.926,0
+apikey,menlo,20,dark,pixelate:16,1,sk_live_51H8xQ2Ab9ZfK3mN7pL,3w_2JLwInJ09Ub0JAW3HtB1NSgl,0.926,0
+apikey,menlo,20,dark,transparent:0.2,0,sk_live_51H8xQ2Ab9ZfK3mN7pL,sk_live_51H8xQ2Ab9ZfK3mN7pL,0.0,1
+apikey,menlo,20,dark,transparent:0.2,1,sk_live_51H8xQ2Ab9ZfK3mN7pL,sk_live_51H8xQ2Ab9ZfK3mN7pL,0.0,1
+apikey,menlo,20,dark,redact:0,0,sk_live_51H8xQ2Ab9ZfK3mN7pL,,1.0,0
+apikey,menlo,20,dark,redact:0,1,sk_live_51H8xQ2Ab9ZfK3mN7pL,,1.0,0
+name,arial,14,dark,blur:2,0,Anna Mueller,Anna Mueller,0.0,1
+name,arial,14,dark,blur:2,1,Anna Mueller,Anna Mueller,0.0,1
+name,arial,14,dark,blur:4,0,Anna Mueller,Anna Mueller,0.0,1
+name,arial,14,dark,blur:4,1,Anna Mueller,Aivrsi lklii,0.833,0
+name,arial,14,dark,blur:8,0,Anna Mueller,QvcirviIiIwj,1.0,0
+name,arial,14,dark,blur:8,1,Anna Mueller,QvcirJirfqri,1.0,0
+name,arial,14,dark,blur:12,0,Anna Mueller,Qbr jizAilri,0.917,0
+name,arial,14,dark,blur:12,1,Anna Mueller,QSi iiij lMi,0.917,0
+name,arial,14,dark,pixelate:4,0,Anna Mueller,Airna fdixir,0.667,0
+name,arial,14,dark,pixelate:4,1,Anna Mueller,Airna fdixir,0.667,0
+name,arial,14,dark,pixelate:8,0,Anna Mueller,lAnui AdqDer,0.667,0
+name,arial,14,dark,pixelate:8,1,Anna Mueller,lAnoj XdaSer,0.667,0
+name,arial,14,dark,pixelate:12,0,Anna Mueller,GiB K WB Wi ,1.0,0
+name,arial,14,dark,pixelate:12,1,Anna Mueller,GiB K WB Wi ,1.0,0
+name,arial,14,dark,pixelate:16,0,Anna Mueller,iiMi W WrMH ,0.917,0
+name,arial,14,dark,pixelate:16,1,Anna Mueller,iiMi W WrMH ,0.917,0
+name,arial,14,dark,transparent:0.2,0,Anna Mueller,Anna Mueller,0.0,1
+name,arial,14,dark,transparent:0.2,1,Anna Mueller,Anna Mueller,0.0,1
+name,arial,14,dark,redact:0,0,Anna Mueller,,1.0,0
+name,arial,14,dark,redact:0,1,Anna Mueller,,1.0,0
+name,arial,20,dark,blur:2,0,Anna Mueller,Anna Mueller,0.0,1
+name,arial,20,dark,blur:2,1,Anna Mueller,Anna Mueller,0.0,1
+name,arial,20,dark,blur:4,0,Anna Mueller,Anna Mueller,0.0,1
+name,arial,20,dark,blur:4,1,Anna Mueller,Anna Mueller,0.0,1
+name,arial,20,dark,blur:8,0,Anna Mueller,AmxnrIfaJtka,0.917,0
+name,arial,20,dark,blur:8,1,Anna Mueller,AivwrJfiiyii,0.917,0
+name,arial,20,dark,blur:12,0,Anna Mueller,OuJniriiGydU,1.0,0
+name,arial,20,dark,blur:12,1,Anna Mueller,OJuJrXjirIpG,1.0,0
+name,arial,20,dark,pixelate:4,0,Anna Mueller,Anna Mueller,0.0,1
+name,arial,20,dark,pixelate:4,1,Anna Mueller,Anna Mueller,0.0,1
+name,arial,20,dark,pixelate:8,0,Anna Mueller,AmIarIZiJJkz,0.833,0
+name,arial,20,dark,pixelate:8,1,Anna Mueller,AmIarIZiJJkz,0.833,0
+name,arial,20,dark,pixelate:12,0,Anna Mueller,qUex ZpwZA  ,0.917,0
+name,arial,20,dark,pixelate:12,1,Anna Mueller,qUev ZpwZA  ,0.917,0
+name,arial,20,dark,pixelate:16,0,Anna Mueller,IGwiS GQQJ  ,1.0,0
+name,arial,20,dark,pixelate:16,1,Anna Mueller,IGwiS wQjAz ,1.0,0
+name,arial,20,dark,transparent:0.2,0,Anna Mueller,Anna Mueller,0.0,1
+name,arial,20,dark,transparent:0.2,1,Anna Mueller,Anna Mueller,0.0,1
+name,arial,20,dark,redact:0,0,Anna Mueller,,1.0,0
+name,arial,20,dark,redact:0,1,Anna Mueller,,1.0,0
+name,menlo,14,dark,blur:2,0,Anna Mueller,Anna Mueller,0.0,1
+name,menlo,14,dark,blur:2,1,Anna Mueller,Anna Mueller,0.0,1
+name,menlo,14,dark,blur:4,0,Anna Mueller,Anna Mueller,0.0,1
+name,menlo,14,dark,blur:4,1,Anna Mueller,Anna Mueller,0.0,1
+name,menlo,14,dark,blur:8,0,Anna Mueller,QrmjrYWjiTni,1.0,0
+name,menlo,14,dark,blur:8,1,Anna Mueller,QrmjrfWjiTui,1.0,0
+name,menlo,14,dark,blur:12,0,Anna Mueller,QZravtXdtruY,0.917,0
+name,menlo,14,dark,blur:12,1,Anna Mueller,QIvvqlfQq VS,1.0,0
+name,menlo,14,dark,pixelate:4,0,Anna Mueller,Anna Mueller,0.0,1
+name,menlo,14,dark,pixelate:4,1,Anna Mueller,Anna Mueller,0.0,1
+name,menlo,14,dark,pixelate:8,0,Anna Mueller,QJajJJmZJimr,0.917,0
+name,menlo,14,dark,pixelate:8,1,Anna Mueller,QJajJJqTJimr,0.917,0
+name,menlo,14,dark,pixelate:12,0,Anna Mueller,QJieJyQJrAir,0.917,0
+name,menlo,14,dark,pixelate:12,1,Anna Mueller,QJieJyQJrOir,0.917,0
+name,menlo,14,dark,pixelate:16,0,Anna Mueller,QM S NLB Qrr,0.833,0
+name,menlo,14,dark,pixelate:16,1,Anna Mueller,QM S NLB Qrr,0.833,0
+name,menlo,14,dark,transparent:0.2,0,Anna Mueller,Anna Mueller,0.0,1
+name,menlo,14,dark,transparent:0.2,1,Anna Mueller,Anna Mueller,0.0,1
+name,menlo,14,dark,redact:0,0,Anna Mueller,,1.0,0
+name,menlo,14,dark,redact:0,1,Anna Mueller,,1.0,0
+name,menlo,20,dark,blur:2,0,Anna Mueller,Anna Mueller,0.0,1
+name,menlo,20,dark,blur:2,1,Anna Mueller,Anna Mueller,0.0,1
+name,menlo,20,dark,blur:4,0,Anna Mueller,Anna Mueller,0.0,1
+name,menlo,20,dark,blur:4,1,Anna Mueller,Anna Mueller,0.0,1
+name,menlo,20,dark,blur:8,0,Anna Mueller,Anna Mueller,0.0,1
+name,menlo,20,dark,blur:8,1,Anna Mueller,Anna Mueller,0.0,1
+name,menlo,20,dark,blur:12,0,Anna Mueller,QinorlWLrAri,0.917,0
+name,menlo,20,dark,blur:12,1,Anna Mueller,QinorlWa Bx ,0.917,0
+name,menlo,20,dark,pixelate:4,0,Anna Mueller,Anna Mueller,0.0,1
+name,menlo,20,dark,pixelate:4,1,Anna Mueller,Anna Mueller,0.0,1
+name,menlo,20,dark,pixelate:8,0,Anna Mueller,Anna Muelnir,0.167,0
+name,menlo,20,dark,pixelate:8,1,Anna Mueller,Anna Muelnir,0.167,0
+name,menlo,20,dark,pixelate:12,0,Anna Mueller,Anna Mueller,0.0,1
+name,menlo,20,dark,pixelate:12,1,Anna Mueller,Anna Mueller,0.0,1
+name,menlo,20,dark,pixelate:16,0,Anna Mueller,dnneJFgIrzqr,0.75,0
+name,menlo,20,dark,pixelate:16,1,Anna Mueller,dnneJFgIrzqr,0.75,0
+name,menlo,20,dark,transparent:0.2,0,Anna Mueller,Anna Mueller,0.0,1
+name,menlo,20,dark,transparent:0.2,1,Anna Mueller,Anna Mueller,0.0,1
+name,menlo,20,dark,redact:0,0,Anna Mueller,,1.0,0
+name,menlo,20,dark,redact:0,1,Anna Mueller,,1.0,0
